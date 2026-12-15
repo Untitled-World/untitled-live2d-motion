@@ -1,0 +1,62 @@
+{
+    "Version": 3,
+    "Meta": {
+        "Name": "face_normal_01",
+        "Duration": 1.0,
+        "Fps": 60.0,
+        "Loop": true,
+        "AreBeziersRestricted": true,
+        "CurveCount": 4,
+        "UserDataCount": 0,
+        "TotalPointCount": 4,
+        "TotalSegmentCount": 4,
+        "TotalUserDataSize": 0
+    },
+    "Curves": [
+        {
+            "Target": "Parameter",
+            "Id": "ParamEyeBallX",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamEyeBallY",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamSpecialEye01",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamHighlightView1",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.0,
+                0.0
+            ]
+        }
+    ],
+    "UserData": []
+}
