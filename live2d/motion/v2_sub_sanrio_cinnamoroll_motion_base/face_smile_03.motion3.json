@@ -1,0 +1,227 @@
+{
+    "Version": 3,
+    "Meta": {
+        "Name": "face_smile_03",
+        "Duration": 1.0,
+        "Fps": 60.0,
+        "Loop": true,
+        "AreBeziersRestricted": true,
+        "CurveCount": 19,
+        "UserDataCount": 0,
+        "TotalPointCount": 19,
+        "TotalSegmentCount": 19,
+        "TotalUserDataSize": 0
+    },
+    "Curves": [
+        {
+            "Target": "Parameter",
+            "Id": "ParamEyeROpen",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamEyeRSmile",
+            "Segments": [
+                0,
+                1.0,
+                2,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamEyeLOpen",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamEyeLSmile",
+            "Segments": [
+                0,
+                1.0,
+                2,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamEye1",
+            "Segments": [
+                0,
+                1.0,
+                2,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "Param2",
+            "Segments": [
+                0,
+                1.0,
+                2,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamEye2",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamEyeKirakira",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamEye3",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "Paramtears",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamEye4",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamEye5R",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamEye5L",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamStarAllonoff",
+            "Segments": [
+                0,
+                1.0,
+                2,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamMouthOpenY",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamMouth1",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamMouth2",
+            "Segments": [
+                0,
+                1.0,
+                2,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamMouth3",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamMouth4",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.0,
+                0.0
+            ]
+        }
+    ],
+    "UserData": []
+}

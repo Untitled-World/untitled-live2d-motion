@@ -7,5 +7,5 @@
   "keyType": "bundle-name",
   "urlTemplate": "https://untitled-world.github.io/untitled-live2d-motion/{path}",
   "deliveryBaseUrl": "https://untitled-world.github.io/untitled-live2d-motion/",
-  "status": "planned"
+  "status": "ready"
 }

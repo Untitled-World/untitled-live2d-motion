@@ -1,0 +1,702 @@
+{
+    "Version": 3,
+    "Meta": {
+        "Name": "face_sparkling_03",
+        "Duration": 2.0,
+        "Fps": 60.0,
+        "Loop": true,
+        "AreBeziersRestricted": true,
+        "CurveCount": 54,
+        "UserDataCount": 0,
+        "TotalPointCount": 92,
+        "TotalSegmentCount": 68,
+        "TotalUserDataSize": 0
+    },
+    "Curves": [
+        {
+            "Target": "Parameter",
+            "Id": "ParamEyeTeary",
+            "Segments": [
+                0,
+                1.0,
+                2,
+                0.0,
+                1.0,
+                1,
+                0.04433333377043406,
+                1.0,
+                0.08866666754086813,
+                -1.4917397539448984e-08,
+                0.13300000131130219,
+                0.0,
+                1,
+                0.17766666412353516,
+                0.0,
+                0.22233332693576813,
+                0.9999999237879192,
+                0.2669999897480011,
+                1.0,
+                1,
+                0.3113333284854889,
+                1.0,
+                0.3556666672229767,
+                3.091776227629831e-08,
+                0.4000000059604645,
+                0.0,
+                1,
+                0.45000000794728595,
+                0.0,
+                0.5000000099341074,
+                1.0000000413258856,
+                0.550000011920929,
+                1.0,
+                2,
+                0.699999988079071,
+                1.0,
+                1,
+                0.7443333268165588,
+                1.0,
+                0.7886666655540466,
+                3.091776227629831e-08,
+                0.8330000042915344,
+                0.0,
+                1,
+                0.8829999963442484,
+                0.0,
+                0.9329999883969625,
+                1.0000001017251523,
+                0.9829999804496765,
+                1.0,
+                1,
+                1.0386666456858318,
+                1.0,
+                1.0943333109219868,
+                -6.822310642344101e-08,
+                1.149999976158142,
+                0.0,
+                1,
+                1.1999999682108562,
+                0.0,
+                1.24999996026357,
+                1.0000001017251523,
+                1.2999999523162842,
+                1.0,
+                2,
+                1.4670000076293945,
+                1.0,
+                1,
+                1.4890000025431316,
+                1.0,
+                1.5109999974568684,
+                -2.0034158036234356e-08,
+                1.5329999923706055,
+                0.0,
+                1,
+                1.5829999844233196,
+                0.0,
+                1.6329999764760335,
+                1.0000001017251523,
+                1.6829999685287476,
+                1.0,
+                1,
+                1.7329999605814617,
+                1.0,
+                1.7829999526341755,
+                -1.0172515230166822e-07,
+                1.8329999446868896,
+                0.0,
+                1,
+                1.8886666297912598,
+                0.0,
+                1.9443333148956299,
+                1.0000000018715236,
+                2.0,
+                1.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamBrowRX",
+            "Segments": [
+                0,
+                0.5,
+                2,
+                2.0,
+                0.5
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamBrowRY",
+            "Segments": [
+                0,
+                0.4000000059604645,
+                2,
+                2.0,
+                0.4000000059604645
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamBrowRAngle",
+            "Segments": [
+                0,
+                0.8999999761581421,
+                2,
+                2.0,
+                0.8999999761581421
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamBrowRForm",
+            "Segments": [
+                0,
+                -0.5,
+                2,
+                2.0,
+                -0.5
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamBrowLX",
+            "Segments": [
+                0,
+                0.5,
+                2,
+                2.0,
+                0.5
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamBrowLY",
+            "Segments": [
+                0,
+                0.4000000059604645,
+                2,
+                2.0,
+                0.4000000059604645
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamBrowLAngle",
+            "Segments": [
+                0,
+                0.8999999761581421,
+                2,
+                2.0,
+                0.8999999761581421
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamBrowLForm",
+            "Segments": [
+                0,
+                -0.5,
+                2,
+                2.0,
+                -0.5
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamBrowWrinkleR",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamBrowWrinkleL",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamEyeROpen",
+            "Segments": [
+                0,
+                1.2000000476837158,
+                2,
+                2.0,
+                1.2000000476837158
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamEyeRSmile",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamEyeRForm",
+            "Segments": [
+                0,
+                -0.5,
+                2,
+                2.0,
+                -0.5
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamEyeLOpen",
+            "Segments": [
+                0,
+                1.2000000476837158,
+                2,
+                2.0,
+                1.2000000476837158
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamEyeLSmile",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamEyeLForm",
+            "Segments": [
+                0,
+                -0.5,
+                2,
+                2.0,
+                -0.5
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamEyeballY",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamEyeSize",
+            "Segments": [
+                0,
+                -0.5,
+                2,
+                2.0,
+                -0.5
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamTear",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamTearR",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamTearL",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "PartOpacity",
+            "Id": "2702650418",
+            "Segments": [
+                0,
+                1.0,
+                2,
+                2.0,
+                1.0
+            ]
+        },
+        {
+            "Target": "PartOpacity",
+            "Id": "4016850494",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamMouthForm",
+            "Segments": [
+                0,
+                0.800000011920929,
+                2,
+                2.0,
+                0.800000011920929
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamMouthForm2",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamTeeth",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamMouthScaleX",
+            "Segments": [
+                0,
+                0.5,
+                2,
+                2.0,
+                0.5
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamMouthScaleY",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamMouthPositionY",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamCheek",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamFaceShadow",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamSweatOn",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamSweatMove",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamCheekAngry",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamEyeHlOn",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamFaceShadow2",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "PartOpacity",
+            "Id": "49527061",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "PartOpacity",
+            "Id": "1187834775",
+            "Segments": [
+                0,
+                -1.0,
+                2,
+                2.0,
+                -1.0
+            ]
+        },
+        {
+            "Target": "PartOpacity",
+            "Id": "1349805549",
+            "Segments": [
+                0,
+                -1.0,
+                2,
+                2.0,
+                -1.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamTearHighlightL",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamTearHighlightR",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "PartOpacity",
+            "Id": "985188359",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "PartOpacity",
+            "Id": "3233281380",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "PartOpacity",
+            "Id": "2223739750",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "PartOpacity",
+            "Id": "1355459769",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "PartOpacity",
+            "Id": "1749871317",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "PartOpacity",
+            "Id": "4047879023",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "PartOpacity",
+            "Id": "2252508153",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "PartOpacity",
+            "Id": "405151322",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "PartOpacity",
+            "Id": "1864445644",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "PartOpacity",
+            "Id": "4129849206",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "PartOpacity",
+            "Id": "2167361504",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "PartOpacity",
+            "Id": "294670961",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.0,
+                0.0
+            ]
+        }
+    ],
+    "UserData": []
+}

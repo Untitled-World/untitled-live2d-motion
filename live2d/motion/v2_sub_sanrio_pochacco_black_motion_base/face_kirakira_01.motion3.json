@@ -1,0 +1,167 @@
+{
+    "Version": 3,
+    "Meta": {
+        "Name": "face_kirakira_01",
+        "Duration": 0.6000000238418579,
+        "Fps": 60.0,
+        "Loop": true,
+        "AreBeziersRestricted": true,
+        "CurveCount": 11,
+        "UserDataCount": 0,
+        "TotalPointCount": 23,
+        "TotalSegmentCount": 15,
+        "TotalUserDataSize": 0
+    },
+    "Curves": [
+        {
+            "Target": "Parameter",
+            "Id": "ParamKiraKira",
+            "Segments": [
+                0,
+                -1.0,
+                2,
+                0.0,
+                -1.0,
+                1,
+                0.07233333090941112,
+                -0.9940000113893508,
+                0.1446666618188222,
+                0.2229989812183638,
+                0.21699999272823334,
+                0.800000011920929,
+                1,
+                0.2446666657924652,
+                1.0000002040805924,
+                0.2723333388566971,
+                0.9999999929795985,
+                0.30000001192092896,
+                1.0,
+                1,
+                0.32766667008399963,
+                1.0,
+                0.3553333282470703,
+                1.000000198682159,
+                0.382999986410141,
+                0.800000011920929,
+                1,
+                0.4553333322207133,
+                0.08899923696264977,
+                0.5276666780312856,
+                -0.9999998810805694,
+                0.6000000238418579,
+                -1.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamEyeROpen",
+            "Segments": [
+                0,
+                1.0,
+                2,
+                0.6000000238418579,
+                1.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamEyeRSmile",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                0.6000000238418579,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamEyeLOpen",
+            "Segments": [
+                0,
+                1.0,
+                2,
+                0.6000000238418579,
+                1.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamEyeLSmile",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                0.6000000238418579,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamEye0",
+            "Segments": [
+                0,
+                1.0,
+                2,
+                0.6000000238418579,
+                1.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamEye1",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                0.6000000238418579,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamEye2",
+            "Segments": [
+                0,
+                1.0,
+                2,
+                0.6000000238418579,
+                1.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamEye3",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                0.6000000238418579,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamSweatonoff",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                0.6000000238418579,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamSweat1",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                0.6000000238418579,
+                0.0
+            ]
+        }
+    ],
+    "UserData": []
+}

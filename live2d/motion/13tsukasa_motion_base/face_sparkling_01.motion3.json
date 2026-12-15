@@ -1,0 +1,538 @@
+{
+    "Version": 3,
+    "Meta": {
+        "Name": "face_sparkling_01",
+        "Duration": 1.4830000400543213,
+        "Fps": 60.0,
+        "Loop": true,
+        "AreBeziersRestricted": true,
+        "CurveCount": 41,
+        "UserDataCount": 0,
+        "TotalPointCount": 70,
+        "TotalSegmentCount": 52,
+        "TotalUserDataSize": 0
+    },
+    "Curves": [
+        {
+            "Target": "Parameter",
+            "Id": "ParamEyeTeary",
+            "Segments": [
+                0,
+                1.0,
+                2,
+                0.0,
+                1.0,
+                1,
+                0.04433333377043406,
+                1.0,
+                0.08866666754086813,
+                -1.4917397539448984e-08,
+                0.13300000131130219,
+                0.0,
+                1,
+                0.17766666412353516,
+                0.0,
+                0.22233332693576813,
+                0.9999999237879192,
+                0.2669999897480011,
+                1.0,
+                1,
+                0.3113333284854889,
+                1.0,
+                0.3556666672229767,
+                3.091776227629831e-08,
+                0.4000000059604645,
+                0.0,
+                1,
+                0.45000000794728595,
+                0.0,
+                0.5000000099341074,
+                1.0000000413258856,
+                0.550000011920929,
+                1.0,
+                2,
+                0.699999988079071,
+                1.0,
+                1,
+                0.7443333268165588,
+                1.0,
+                0.7886666655540466,
+                3.091776227629831e-08,
+                0.8330000042915344,
+                0.0,
+                1,
+                0.8829999963442484,
+                0.0,
+                0.9329999883969625,
+                1.0000001017251523,
+                0.9829999804496765,
+                1.0,
+                1,
+                1.0386666456858318,
+                1.0,
+                1.0943333109219868,
+                -6.822310642344101e-08,
+                1.149999976158142,
+                0.0,
+                1,
+                1.1999999682108562,
+                0.0,
+                1.24999996026357,
+                1.0000001017251523,
+                1.2999999523162842,
+                1.0,
+                2,
+                1.4670000076293945,
+                1.0,
+                1,
+                1.4723333517710369,
+                1.0,
+                1.477666695912679,
+                0.9370000727797729,
+                1.4830000400543213,
+                0.843999981880188
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamBrowWrinkleL",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.4830000400543213,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamBrowWrinkleR",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.4830000400543213,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamBrowRX",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.4830000400543213,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamBrowRY",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.4830000400543213,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamBrowRAngle",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.4830000400543213,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamBrowRForm",
+            "Segments": [
+                0,
+                0.5,
+                2,
+                1.4830000400543213,
+                0.5
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamBrowLX",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.4830000400543213,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamBrowLY",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.4830000400543213,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamBrowLAngle",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.4830000400543213,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamBrowLForm",
+            "Segments": [
+                0,
+                0.5,
+                2,
+                1.4830000400543213,
+                0.5
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamEyeROpen",
+            "Segments": [
+                0,
+                1.2000000476837158,
+                2,
+                1.4830000400543213,
+                1.2000000476837158
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamEyeRSmile",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.4830000400543213,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamEyeRForm",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.4830000400543213,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamEyeLOpen",
+            "Segments": [
+                0,
+                1.2000000476837158,
+                2,
+                1.4830000400543213,
+                1.2000000476837158
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamEyeLSmile",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.4830000400543213,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamEyeLForm",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.4830000400543213,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamEyeballY",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.4830000400543213,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamEyeSize",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.4830000400543213,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamTear",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.4830000400543213,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamMouthForm",
+            "Segments": [
+                0,
+                0.6000000238418579,
+                2,
+                1.4830000400543213,
+                0.6000000238418579
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamMouthForm2",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.4830000400543213,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamTeeth",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.4830000400543213,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamMouthScaleX",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.4830000400543213,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamMouthScaleY",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.4830000400543213,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamMouthPositionY",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.4830000400543213,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamCheek",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.4830000400543213,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamFaceShadow",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.4830000400543213,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamFaceShadow2",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.4830000400543213,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamSweatOn",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.4830000400543213,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamSweatMove",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.4830000400543213,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamCheekAngry",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.4830000400543213,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamTear2",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.4830000400543213,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamTearHighlightL",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.4830000400543213,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamTearL",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.4830000400543213,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamTearL2",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.4830000400543213,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamTear4",
+            "Segments": [
+                0,
+                -1.0,
+                2,
+                1.4830000400543213,
+                -1.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamTearR",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.4830000400543213,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamTearR2",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.4830000400543213,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamTear3",
+            "Segments": [
+                0,
+                -1.0,
+                2,
+                1.4830000400543213,
+                -1.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamTearHighlightR",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.4830000400543213,
+                0.0
+            ]
+        }
+    ],
+    "UserData": []
+}

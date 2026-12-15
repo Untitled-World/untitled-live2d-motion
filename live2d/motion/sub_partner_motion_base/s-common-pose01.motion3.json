@@ -1,0 +1,194 @@
+{
+    "Version": 3,
+    "Meta": {
+        "Name": "s-common-pose01",
+        "Duration": 2.0169999599456787,
+        "Fps": 60.0,
+        "Loop": true,
+        "AreBeziersRestricted": true,
+        "CurveCount": 16,
+        "UserDataCount": 0,
+        "TotalPointCount": 16,
+        "TotalSegmentCount": 16,
+        "TotalUserDataSize": 0
+    },
+    "Curves": [
+        {
+            "Target": "Parameter",
+            "Id": "ParamPositionX",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.0169999599456787,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamPositionY",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.0169999599456787,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamRotationZ",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.0169999599456787,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamAngleX",
+            "Segments": [
+                0,
+                -4.0,
+                2,
+                2.0169999599456787,
+                -4.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamAngleY",
+            "Segments": [
+                0,
+                -14.0,
+                2,
+                2.0169999599456787,
+                -14.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamAngleZ",
+            "Segments": [
+                0,
+                -6.0,
+                2,
+                2.0169999599456787,
+                -6.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamEyeROpen",
+            "Segments": [
+                0,
+                1.0,
+                2,
+                2.0169999599456787,
+                1.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamEyeLOpen",
+            "Segments": [
+                0,
+                1.0,
+                2,
+                2.0169999599456787,
+                1.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamEyeballX",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.0169999599456787,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamBodyAngleX",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.0169999599456787,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamBodyAngleY",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.0169999599456787,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamBodyAngleZ",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.0169999599456787,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamUpperBodyZ",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.0169999599456787,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamBreath",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.0169999599456787,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamShoulderR",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.0169999599456787,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamShoulderL",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.0169999599456787,
+                0.0
+            ]
+        }
+    ],
+    "UserData": []
+}

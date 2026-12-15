@@ -1,0 +1,29 @@
+{
+    "Version": 3,
+    "Meta": {
+        "Name": "face_lightoff_01",
+        "Duration": 1.0,
+        "Fps": 60.0,
+        "Loop": true,
+        "AreBeziersRestricted": true,
+        "CurveCount": 1,
+        "UserDataCount": 0,
+        "TotalPointCount": 1,
+        "TotalSegmentCount": 1,
+        "TotalUserDataSize": 0
+    },
+    "Curves": [
+        {
+            "Target": "Parameter",
+            "Id": "PARAM_HIGHLIGHT_VIEW",
+            "Segments": [
+                0,
+                1.0,
+                2,
+                1.0,
+                1.0
+            ]
+        }
+    ],
+    "UserData": []
+}

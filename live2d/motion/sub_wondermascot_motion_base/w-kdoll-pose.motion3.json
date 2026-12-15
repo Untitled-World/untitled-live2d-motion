@@ -1,0 +1,249 @@
+{
+    "Version": 3,
+    "Meta": {
+        "Name": "w-kdoll-pose",
+        "Duration": 2.5999999046325684,
+        "Fps": 60.0,
+        "Loop": true,
+        "AreBeziersRestricted": true,
+        "CurveCount": 21,
+        "UserDataCount": 0,
+        "TotalPointCount": 21,
+        "TotalSegmentCount": 21,
+        "TotalUserDataSize": 0
+    },
+    "Curves": [
+        {
+            "Target": "PartOpacity",
+            "Id": "0",
+            "Segments": [
+                0,
+                1.0,
+                2,
+                2.5999999046325684,
+                1.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamPositionX",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.5999999046325684,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamPositionY",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.5999999046325684,
+                0.0
+            ]
+        },
+        {
+            "Target": "PartOpacity",
+            "Id": "1407966070",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.5999999046325684,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamAngleX",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.5999999046325684,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamAngleY",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.5999999046325684,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamAngleZ",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.5999999046325684,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamBodyAngleX",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.5999999046325684,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamBodyAngleY",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.5999999046325684,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamBodyAngleZ",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.5999999046325684,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamBreath",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.5999999046325684,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamUpperBody",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.5999999046325684,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamArmR01",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.5999999046325684,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "PARAM_ARM_R_X",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.5999999046325684,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamArmL01",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.5999999046325684,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "PARAM_ARM_L_X",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                2.5999999046325684,
+                0.0
+            ]
+        },
+        {
+            "Target": "PartOpacity",
+            "Id": "PARTS_CORE",
+            "Segments": [
+                0,
+                1.0,
+                2,
+                2.5999999046325684,
+                1.0
+            ]
+        },
+        {
+            "Target": "PartOpacity",
+            "Id": "PARTS_FACE",
+            "Segments": [
+                0,
+                1.0,
+                2,
+                2.5999999046325684,
+                1.0
+            ]
+        },
+        {
+            "Target": "PartOpacity",
+            "Id": "PARTS_ARM_L",
+            "Segments": [
+                0,
+                1.0,
+                2,
+                2.5999999046325684,
+                1.0
+            ]
+        },
+        {
+            "Target": "PartOpacity",
+            "Id": "PARTS_ARM_R",
+            "Segments": [
+                0,
+                1.0,
+                2,
+                2.5999999046325684,
+                1.0
+            ]
+        },
+        {
+            "Target": "PartOpacity",
+            "Id": "2807235010",
+            "Segments": [
+                0,
+                1.0,
+                2,
+                2.5999999046325684,
+                1.0
+            ]
+        }
+    ],
+    "UserData": []
+}

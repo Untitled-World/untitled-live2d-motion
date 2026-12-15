@@ -1,0 +1,73 @@
+{
+    "Version": 3,
+    "Meta": {
+        "Name": "face_angry_01",
+        "Duration": 1.0,
+        "Fps": 60.0,
+        "Loop": true,
+        "AreBeziersRestricted": true,
+        "CurveCount": 5,
+        "UserDataCount": 0,
+        "TotalPointCount": 5,
+        "TotalSegmentCount": 5,
+        "TotalUserDataSize": 0
+    },
+    "Curves": [
+        {
+            "Target": "Parameter",
+            "Id": "PARAM_MOUTH_OPEN_Y",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "PARAM_SPECIAL_EYE",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "PARAM_TEAR_FROM",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "PARAM_EYE_FORM",
+            "Segments": [
+                0,
+                1.0,
+                2,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "PARAM_TEAR",
+            "Segments": [
+                0,
+                -1.0,
+                2,
+                1.0,
+                -1.0
+            ]
+        }
+    ],
+    "UserData": []
+}
