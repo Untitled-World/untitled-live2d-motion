@@ -1,0 +1,227 @@
+{
+    "Version": 3,
+    "Meta": {
+        "Name": "w-dayo-pose",
+        "Duration": 1.0,
+        "Fps": 60.0,
+        "Loop": true,
+        "AreBeziersRestricted": true,
+        "CurveCount": 19,
+        "UserDataCount": 0,
+        "TotalPointCount": 19,
+        "TotalSegmentCount": 19,
+        "TotalUserDataSize": 0
+    },
+    "Curves": [
+        {
+            "Target": "PartOpacity",
+            "Id": "0",
+            "Segments": [
+                0,
+                1.0,
+                2,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamPositionX",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamPositionY",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamRotationZ",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamAngleX",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamAngleY",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamAngleZ",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamBodyAngleX",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamBodyAngleY",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamBodyAngleZ",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamBreath",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamUpperBody",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamArmR1",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamArmL1",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                1.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "PartOpacity",
+            "Id": "PartCore",
+            "Segments": [
+                0,
+                1.0,
+                2,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "Target": "PartOpacity",
+            "Id": "PartFace",
+            "Segments": [
+                0,
+                1.0,
+                2,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "Target": "PartOpacity",
+            "Id": "PartArmL",
+            "Segments": [
+                0,
+                1.0,
+                2,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "Target": "PartOpacity",
+            "Id": "PartArmR",
+            "Segments": [
+                0,
+                1.0,
+                2,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "Target": "PartOpacity",
+            "Id": "PartSketch",
+            "Segments": [
+                0,
+                1.0,
+                2,
+                1.0,
+                1.0
+            ]
+        }
+    ],
+    "UserData": []
+}
