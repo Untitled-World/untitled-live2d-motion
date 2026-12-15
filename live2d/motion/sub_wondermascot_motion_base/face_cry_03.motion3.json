@@ -1,0 +1,17 @@
+{
+    "Version": 3,
+    "Meta": {
+        "Name": "face_cry_03",
+        "Duration": 1.0,
+        "Fps": 60.0,
+        "Loop": true,
+        "AreBeziersRestricted": true,
+        "CurveCount": 0,
+        "UserDataCount": 0,
+        "TotalPointCount": 0,
+        "TotalSegmentCount": 0,
+        "TotalUserDataSize": 0
+    },
+    "Curves": [],
+    "UserData": []
+}
