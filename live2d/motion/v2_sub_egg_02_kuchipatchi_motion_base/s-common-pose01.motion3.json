@@ -1,0 +1,271 @@
+{
+    "Version": 3,
+    "Meta": {
+        "Name": "s-common-pose01",
+        "Duration": 0.017000000923871994,
+        "Fps": 60.0,
+        "Loop": true,
+        "AreBeziersRestricted": true,
+        "CurveCount": 23,
+        "UserDataCount": 0,
+        "TotalPointCount": 23,
+        "TotalSegmentCount": 23,
+        "TotalUserDataSize": 0
+    },
+    "Curves": [
+        {
+            "Target": "Parameter",
+            "Id": "ParamPositionX",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                0.017000000923871994,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamPositionY",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                0.017000000923871994,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamRotationZ",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                0.017000000923871994,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamAngleX",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                0.017000000923871994,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamAngleY",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                0.017000000923871994,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamAngleZ",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                0.017000000923871994,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamBodyAngleY",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                0.017000000923871994,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamBodyAngleZ",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                0.017000000923871994,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamBodyLegZ",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                0.017000000923871994,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamBodyLegY",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                0.017000000923871994,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamBreath",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                0.017000000923871994,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamArm1R",
+            "Segments": [
+                0,
+                1.0,
+                2,
+                0.017000000923871994,
+                1.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamArm2R",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                0.017000000923871994,
+                0.0
+            ]
+        },
+        {
+            "Target": "PartOpacity",
+            "Id": "2599573893",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                0.017000000923871994,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamArm1L",
+            "Segments": [
+                0,
+                1.0,
+                2,
+                0.017000000923871994,
+                1.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamArm2L",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                0.017000000923871994,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamArm3L",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                0.017000000923871994,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamShoulderR",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                0.017000000923871994,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamArmR1",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                0.017000000923871994,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamShoulderL",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                0.017000000923871994,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamArmL1",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                0.017000000923871994,
+                0.0
+            ]
+        },
+        {
+            "Target": "PartOpacity",
+            "Id": "1775867801",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                0.017000000923871994,
+                0.0
+            ]
+        },
+        {
+            "Target": "PartOpacity",
+            "Id": "2480319226",
+            "Segments": [
+                0,
+                0.0,
+                2,
+                0.017000000923871994,
+                0.0
+            ]
+        }
+    ],
+    "UserData": []
+}
